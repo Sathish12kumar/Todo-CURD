@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.btn {
+  @apply cursor-pointer py-2 px-3 rounded-md capitalize font-bold;
+}
+
+#root {
+  @apply flex items-center justify-center flex-col h-dvh;
+}
